@@ -1,5 +1,7 @@
 # Kibi Area MPM: sampled versus assumed negatives (reproducibility code)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25441228.svg)](https://doi.org/10.5281/zenodo.25441228)
+
 Modelling code for the study
 
 > **Sampled versus assumed negatives in gold prospectivity mapping from airborne magnetic and radiometric data in the Kibi Area, Ghana**
@@ -49,7 +51,7 @@ or in Python
 import kibi_mpm as mpm
 mpm.reproduce_all()
 ```
-At the end, `check_against_published()` lists the key quantities beside the values in the manuscript and marks each one OK or REVIEW. These quantities are the cell counts, the spatial cross-validation AUC of all eleven models (Table 3), the three baselines (Table 4), the Elkan-Noto label frequency, the MESS extrapolation share, Cramér's V and the target tiers. The check is also written to `tables/check_against_published.csv`. The full run took about 55 to 75 min on a desktop computer.
+At the end, `check_against_published()` lists the key quantities beside the values in the manuscript and marks each one OK or REVIEW. These quantities are the cell counts, the spatial cross-validation AUC of all eleven models (Table 3), the three baselines (Table 4), the Elkan-Noto label frequency, the MESS extrapolation share, Cramér's V and the target tiers. The check is also written to `tables/check_against_published.csv`. The full run took about 75 min on a desktop computer.
 
 To run part of the workflow:
 ```python
@@ -89,6 +91,11 @@ python kibi_mpm.py
 python kibi_mpm.py --summary
 ```
 This writes per-layer summary statistics (n, min, max, mean, standard deviation and median) to `tables/summary_stats_grid.csv` and `tables/summary_stats_point_sets.csv`. They cover the whole grid and the occurrence, published-negative and sampled-low cells, without disclosing any individual confidential value.
+
+## How to cite
+If you use this code, please cite it as
+
+> Forson, E.D., Amponsah, P.O., Darkwa, A., Bokor, R.D., Otabil, B.K., Adjabah, D.E., Domotey, C.A., 2026. kibi_mpm: reproducibility code for sampled versus assumed negatives in gold prospectivity mapping, Kibi Area, Ghana (version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25441228
 
 ## Tested environment
 Python 3.10.20 with the versions pinned in `requirements.txt` (numpy 2.2.6, pandas 2.3.3, scikit-learn 1.5.2, scipy 1.15.2, rasterio 1.4.3, geopandas 1.1.4, matplotlib 3.10.9, elapid 1.0.3). MaxEnt uses elapid. Without elapid, it falls back to an infinitely weighted logistic regression, which does not reproduce the published MaxEnt numbers.

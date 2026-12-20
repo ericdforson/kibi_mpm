@@ -4,6 +4,8 @@ title: "kibi_mpm: reproducibility code for sampled versus assumed negatives in g
 version: 1.0.0
 date-released: 2026-12-20
 license: MIT
+doi: 10.5281/zenodo.25441228
+repository-code: "https://github.com/ericdforson/kibi_mpm"
 authors:
   - family-names: Forson
     given-names: Eric Dominic
@@ -20,6 +22,12 @@ authors:
     affiliation: "Department of Earth Science, University of Ghana, Legon"
   - family-names: Otabil
     given-names: Benjamin Kofi
+    affiliation: "Department of Earth Science, University of Ghana, Legon"
+  - family-names: Adjabah
+    given-names: Delphina Edem
+    affiliation: "Department of Earth Science, University of Ghana, Legon"
+  - family-names: Domotey
+    given-names: Charlotte Appah
     affiliation: "Department of Earth Science, University of Ghana, Legon"
 keywords:
   - mineral prospectivity mapping
