@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "kibi_mpm: reproducibility code for sampled versus assumed negatives in gold prospectivity mapping, Kibi Area, Ghana"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: Forson
+    given-names: Eric Dominic
+    affiliation: "Department of Physics, University of Ghana, Legon"
+    email: edforson@ug.edu.gh
+  - family-names: Amponsah
+    given-names: Prince Ofori
+    affiliation: "Department of Earth Science, University of Ghana, Legon"
+  - family-names: Darkwa
+    given-names: Alfreda
+    affiliation: "Department of Earth Science, University of Ghana, Legon"
+  - family-names: Bokor
+    given-names: Reinnold Delali
+    affiliation: "Department of Earth Science, University of Ghana, Legon"
+  - family-names: Otabil
+    given-names: Benjamin Kofi
+    affiliation: "Department of Earth Science, University of Ghana, Legon"
+keywords:
+  - mineral prospectivity mapping
+  - positive-unlabelled learning
+  - one-class classification
+  - gold
+  - Ghana
